@@ -60,3 +60,4 @@ All of the prop objects are stacked on top of eachother at `0,0,0`, so you can c
 
 ![Finished import](https://cdn.discordapp.com/attachments/486077828404609035/898446791824007188/unknown.png)
 
+That's it! You should now be able to mess with the model and textures in Blender!
