@@ -9,7 +9,9 @@ Tools used
 * [Blender](https://www.blender.org/download/) `v2.93.1`
 
 ## Step 1. Extract
-Open AssetStudioGUI and load `sharedassets67.assets`.
+Each character seems to be in their own "sharedassets#.assets" file. Helga is currently in 67.
+
+Open AssetStudioGUI and load `sharedassets67.assets`
 
 Find `char_rival`, and export with `Model -> Export Selected Objects (split)`
 
