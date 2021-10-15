@@ -2,6 +2,8 @@
 
 Note: This assumes some Blender knowledge! This guide is aimed at 3d modelers and texture artists.
 
+![Finished export](https://cdn.discordapp.com/attachments/486077828404609035/898452998156611604/unknown.png)
+
 Tools used
 * [AssetStudioGUI](https://github.com/Perfare/AssetStudio/releases/latest) `v0.16.0`
 * [Blender](https://www.blender.org/download/) `v2.93.1`
