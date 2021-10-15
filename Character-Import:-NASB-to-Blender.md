@@ -1,9 +1,22 @@
 # How I got Helga into Blender
+
+Note: This assumes some Blender knowledge! This guide is aimed at 3d modelers and texture artists.
+
+Tools used
+* [AssetStudioGUI](https://github.com/Perfare/AssetStudio/releases/latest) `v0.16.0`
+* [Blender](https://www.blender.org/download/) `v2.93.1`
+
 ## Step 1. Extract
-Use AssetStudioGUI to extract `char_rival` with Model -> Export Selected Objects (split)
-This should give you an fbx file and all of the textures
+Open AssetStudioGUI and load `sharedassets67.assets`.
+
+Find `char_rival`, and export with `Model -> Export Selected Objects (split)`
 
 ![AssetStudioGUI](https://cdn.discordapp.com/attachments/486077828404609035/898442168983756830/unknown.png)
+
+***This might take a long time!***
+
+When it's done, it should say `Finished exporting char_rival` and you should have an FBX file and all of the textures in the folder you selected.
+
 
 ## Step 2. Import
 Import FBX into Blender with `Import` -> `FBX .fbx`
