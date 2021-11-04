@@ -9,9 +9,10 @@ Tools used
 * [Blender](https://www.blender.org/download/) `v2.93.1`
 
 ## Step 1. Extract
-Each character seems to be in their own "sharedassets#.assets" file. Helga is currently in 67.
 
-Open AssetStudioGUI and load `sharedassets67.assets`
+Each character has their own "sharedassets#.assets" file. You can find the character ID you are looking for in the [Character ID list](https://github.com/megalon/nasb-modding/wiki/SharedAsset-IDs-Guide#characters). This may change in future game updates!
+
+Helga is currently number `67`, so open AssetStudioGUI and load `sharedassets67.assets`
 
 Find `char_rival`, and export with `Model -> Export Selected Objects (split)`
 
