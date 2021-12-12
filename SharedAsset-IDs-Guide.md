@@ -5,6 +5,8 @@ You can find the asset files in:
 
 For example, Spongebob's file would be `sharedassets4.assets`
 
+# !! This is now out of date !!
+
 ## Characters
 | Character | ID |
 | ---- | ---- |
